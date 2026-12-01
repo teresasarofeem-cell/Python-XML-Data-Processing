@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+   ITS 462 Lab 6
+   Ten Restaurants located in IL and IN
+-->
+
+<restaurants>
+   <restaurant ID="s001">
+      <name>Windy City Grill</name>
+      <address>108 Magnolia Avenue</address>
+      <city>Chicago</city>
+      <state>IL</state>
+      <zip>60616</zip>
+      <phone>(312) 555-3181</phone>
+      <manager>Li Jiang</manager>
+   </restaurant>
+   <restaurant ID="s002">
+      <name>Lakefront Bistro</name>
+      <address>44 Fordham Avenue</address>
+      <city>Naperville</city>
+      <state>IL</state>
+      <zip>60540</zip>
+      <phone>(630) 555-4005</phone>
+      <manager>Carol Vetter</manager>
+   </restaurant>
+   <restaurant ID="s003">
+      <name>Harvest Table</name>
+      <address>85 Mountain View Lane</address>
+      <city>Bloomington</city>
+      <state>IN</state>
+      <zip>47404</zip>
+      <phone>(812) 555-7717</phone>
+      <manager>Yao Ping</manager>
+   </restaurant>
+   <restaurant ID="s004">
+      <name>Hoosier BBQ</name>
+      <address>717 East Third Street</address>
+      <city>Indianapolis</city>
+      <state>IN</state>
+      <zip>46204</zip>
+      <phone>(317) 555-0011</phone>
+      <manager>David Young</manager>
+   </restaurant>
+   <restaurant ID="s005">
+      <name>Prairie Kitchen</name>
+      <address>41 Business Court West</address>
+      <city>Champaign</city>
+      <state>IL</state>
+      <zip>61820</zip>
+      <phone>(217) 555-6883</phone>
+      <manager>Paula Deeds</manager>
+   </restaurant>
+   <restaurant ID="s006">
+      <name>Riverfront Diner</name>
+      <address>44 Ocean View Court</address>
+      <city>Evansville</city>
+      <state>IN</state>
+      <zip>47713</zip>
+      <phone>(812) 555-9218</phone>
+      <manager>Emi Kasai</manager>
+   </restaurant>
+   <restaurant ID="s007">
+      <name>Maple Tree Café</name>
+      <address>550 Maple Tree Drive</address>
+      <city>Gary</city>
+      <state>IN</state>
+      <zip>46402</zip>
+      <phone>(219) 555-1499</phone>
+      <manager>Kevin Reed</manager>
+   </restaurant>
+   <restaurant ID="s008">
+      <name>Sunset Restaurant</name>
+      <address>89204 East Sunset Lane</address>
+      <city>Peoria</city>
+      <state>IL</state>
+      <zip>61602</zip>
+      <phone>(309) 555-7783</phone>
+      <manager>Michi Ogata</manager>
+   </restaurant>
+   <restaurant ID="s009">
+      <name>Mountain Café</name>
+      <address>62 North Devon Street</address>
+      <city>Rockford</city>
+      <state>IL</state>
+      <zip>61101</zip>
+      <phone>(815) 555-2249</phone>
+      <manager>Ian Paulson</manager>
+   </restaurant>
+   <restaurant ID="s010">
+      <name>Second Avenue Grill</name>
+      <address>3941 Second Avenue East</address>
+      <city>Fort Wayne</city>
+      <state>IN</state>
+      <zip>46805</zip>
+      <phone>(260) 555-6781</phone>
+      <manager>Chou Toyama</manager>
+   </restaurant>
+</restaurants>
